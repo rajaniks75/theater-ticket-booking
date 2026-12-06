@@ -1,3 +1,4 @@
+
 # Theatre Ticket Booking Management System
 
 Full-stack mini-project built with HTML5, Bootstrap 5, Vanilla JavaScript, Spring Boot REST API, Spring Data JPA and embedded H2 database.
@@ -37,6 +38,10 @@ mvn clean package
 java -jar target/theatre-ticket-booking-0.0.1-SNAPSHOT.jar
 ```
 Open  https://theater-ticket-booking-production.up.railway.app/
+
+<img width="1793" height="793" alt="Screenshot 2026-12-06 145915" src="https://github.com/user-attachments/assets/866b5f4a-2f7e-4edc-b4cc-9252d8dfd342" />
+<img width="1867" height="637" alt="Screenshot 2026-12-06 145641" src="https://github.com/user-attachments/assets/a2433279-a8a8-4299-aa94-a08614e09ebd" />
+
 
 ## Import into Spring Tool Suite
 1. Extract the ZIP.
