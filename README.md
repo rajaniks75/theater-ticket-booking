@@ -36,7 +36,7 @@ Or:
 mvn clean package
 java -jar target/theatre-ticket-booking-0.0.1-SNAPSHOT.jar
 ```
-Open **http://localhost:8080**.
+Open  https://theater-ticket-booking-production.up.railway.app/
 
 ## Import into Spring Tool Suite
 1. Extract the ZIP.
